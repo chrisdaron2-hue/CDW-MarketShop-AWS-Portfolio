@@ -125,19 +125,21 @@ live production security assessment.
 
 ## Architecture Overview
 
-Frontend (React Native / Expo)
-    |
-    +-- Amazon Cognito (Authentication)
-    |
-    +-- Amazon API Gateway
-    |       |
-    |       +-- AWS Lambda
-    |       +-- Amazon S3
-    |       +-- Amazon DynamoDB
-    |
-    +-- Stripe Checkout / Webhooks
+CDW MarketShop uses a serverless cloud architecture
+distributed across two AWS regions.
 
-Infrastructure managed using Terraform.
+- **Frontend:** React Native and Expo, hosted on Vercel.
+- **Authentication:** Amazon Cognito.
+- **Backend:** AWS Lambda, API Gateway and Lambda Function URLs.
+- **Storage:** Amazon S3 and DynamoDB.
+- **Payments:** Stripe Checkout and webhook processing.
+- **Security:** IAM permissions and authenticated ownership validation.
+- **Monitoring:** Amazon CloudWatch, SNS and SQS.
+- **Infrastructure:** Terraform Infrastructure as Code.
+- **Disaster Recovery:** DynamoDB point-in-time recovery.
+
+The architecture diagram below illustrates the major
+cloud services and their logical relationships.
 
 ## Portfolio Scope
 
@@ -237,10 +239,10 @@ for browsing, buying, and selling products.
 A seller management interface for viewing
 listings, orders, messages, reviews, and revenue.
 
-![Seller Dashboard](Screenshot%202026-08-11%20at%2020.24.00.png)
+![Seller Dashboard](Screenshot%202026-08-11%20at%2020.32.05.png)
 
 ### 3. Product Upload Interface
 Product listing form supporting multiple
 product images and item details.
 
-![Product Upload](Screenshot%202026-08-11%20at%2020.32.05.png)
+![Product Upload](Screenshot%202026-08-11%20at%2020.24.00.png)
