@@ -87,6 +87,17 @@
     a { color: var(--accent); }
     a.button { color: #081426; }
     a.secondary { color: var(--text); }
+
+    .metrics-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    @media (max-width: 600px) {
+      .metrics-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
   </style>
 </head>
 <body>
@@ -212,6 +223,123 @@
 
 
   
+
+  <section class="container" id="cloud-reliability">
+    <h2>Cloud Security & Infrastructure Reliability</h2>
+
+    <p>
+      Strengthening CDW MarketShop through secure identity
+      management, infrastructure automation, database recovery
+      protection, and automated testing.
+    </p>
+
+    <div class="grid metrics-grid">
+      <div class="card">
+        <h3 style="color: var(--accent); font-size: 32px;">77/77</h3>
+        <p>Automated regression and security tests passed.</p>
+      </div>
+
+      <div class="card">
+        <h3 style="color: var(--accent); font-size: 32px;">35 Days</h3>
+        <p>Point-in-time recovery configured for both DynamoDB tables.</p>
+      </div>
+
+      <div class="card">
+        <h3 style="color: var(--accent); font-size: 32px;">2 Regions</h3>
+        <p>AWS infrastructure across eu-central-1 and us-east-1.</p>
+      </div>
+
+      <div class="card">
+        <h3 style="color: var(--accent); font-size: 32px;">0 Drift</h3>
+        <p>No infrastructure differences detected by the full Terraform plan.</p>
+      </div>
+    </div>
+
+    <h3 style="margin-top: 35px;">Engineering Achievements</h3>
+
+    <div class="grid">
+      <div class="card">
+        <h3>Identity & Access Security</h3>
+        <p>
+          Implemented Cognito-based authentication,
+          seller ownership authorization, and protected
+          product and order operations.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Disaster Recovery</h3>
+        <p>
+          Enabled DynamoDB point-in-time recovery for
+          Products and Orders, with a 35-day recovery window.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Infrastructure as Code</h3>
+        <p>
+          Managed AWS resources using Terraform,
+          validated configurations, and completed
+          a full infrastructure drift assessment.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Data Integrity Auditing</h3>
+        <p>
+          Audited historical buyer and seller identity fields,
+          identified legacy data limitations, and preserved
+          existing records without unsafe ownership migration.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Automated Testing</h3>
+        <p>
+          Executed 73 application regression tests and
+          four source-level order security tests covering
+          authentication, authorization, and update restrictions.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Monitoring & Reliability</h3>
+        <p>
+          Configured CloudWatch logging, image validation
+          alarms, SQS failure handling, and AWS budget monitoring.
+        </p>
+      </div>
+    </div>
+
+    <h3 style="margin-top: 35px;">Multi-Region AWS Infrastructure</h3>
+
+    <div class="grid">
+      <div class="card">
+        <h3>Europe — Frankfurt</h3>
+        <p>eu-central-1</p>
+        <p>
+          API Gateway, Products Lambda, DynamoDB Products,
+          S3 image storage, and image validation services.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>US East — Northern Virginia</h3>
+        <p>us-east-1</p>
+        <p>
+          Amazon Cognito, Orders Lambda, DynamoDB Orders,
+          SES email tracking, SNS, and SQS.
+        </p>
+      </div>
+    </div>
+
+    <p style="margin-top: 25px;">
+      <strong>Assessment date:</strong> 7 December 2026.
+      Database restoration testing and comprehensive live
+      security testing remain future validation tasks.
+    </p>
+  </section>
+
   <section class="container" id="grocerymate">
     <h2>GroceryMate — AWS Three-Tier Architecture</h2>
 
